@@ -2,7 +2,7 @@
      width="1200" height="175" viewBox="0 0 1200 175"
      role="img" aria-labelledby="stack-light-title stack-light-desc">
   <title id="stack-light-title">Across the Stack — Hardware, Systems, and Applications</title>
-  <desc id="stack-light-desc">Three-column summary of Gabriel Duarte Frias's engineering stack: Hardware and FPGA (VHDL, Intel Quartus, ModelSim), Systems and Core CS (C, Java, x86 Assembly, Linux), and Apps and Applied AI (Python, FastAPI, TypeScript, Preact).</desc>
+  <desc id="stack-light-desc">Three-column summary of Gabriel Duarte Frias's engineering stack: Hardware and FPGA (VHDL, Intel Quartus, ModelSim), Systems and Core CS (C, Java, x86 Assembly, Linux), and Apps and Applied AI (Python, TypeScript, FastAPI, Next.js, Convex).</desc>
 
   <defs>
     <clipPath id="stack-light-clip-1"><rect x="0" y="0" width="380" height="151" rx="14"/></clipPath>
@@ -89,8 +89,8 @@
     <text class="sl-sans" x="64" y="45" font-size="19.5" font-weight="700" fill="#1F2328">Apps &amp; Applied AI</text>
     <circle class="sl-accent-dot" cx="348" cy="39" r="4" fill="#0284C7"/>
 
-    <text class="sl-mono" x="24" y="84" font-size="14.5" font-weight="600" fill="#0284C7">Python · FastAPI · TS · Preact</text>
-    <text class="sl-sans" x="24" y="114" font-size="15.5" fill="#57606A">MV3 extensions, Whisper GPU &amp; full-stack</text>
+    <text class="sl-mono" x="24" y="84" font-size="14.5" font-weight="600" fill="#0284C7">Python · TS · FastAPI · Next.js</text>
+    <text class="sl-sans" x="24" y="114" font-size="15.5" fill="#57606A">MV3 extensions, Whisper GPU &amp; Convex</text>
     <text class="sl-mono" x="24" y="136" font-size="12.5" fill="#6E7781">LAYER 2 · PRODUCT &amp; TOOLING</text>
   </g>
 </svg>

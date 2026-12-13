@@ -2,7 +2,7 @@
      width="1200" height="360" viewBox="0 0 1200 360"
      role="img" aria-labelledby="hero-light-title hero-light-desc">
   <title id="hero-light-title">Gabriel Duarte Frias — Hardware-to-Apps Computer Engineering Profile</title>
-  <desc id="hero-light-desc">Light-theme hero banner for Gabriel Duarte Frias, Computer Engineering student at PUC-Campinas (Class of 2029), showcasing end-to-end systems from FPGA/VHDL hardware and C data structures to Python FastAPI and TypeScript applications.</desc>
+  <desc id="hero-light-desc">Light-theme hero banner for Gabriel Duarte Frias, Computer Engineering student at PUC-Campinas (Class of 2029), showcasing end-to-end systems from FPGA/VHDL hardware and C data structures to Python FastAPI, Next.js, Convex, and TypeScript applications.</desc>
 
   <defs>
     <pattern id="hero-light-grid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -115,8 +115,8 @@
       <g transform="translate(732 82)">
         <rect width="392" height="64" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
         <rect x="0" y="0" width="5" height="64" rx="2.5" fill="#0284C7"/>
-        <text class="hl-sans" x="20" y="27" font-size="17" font-weight="600" fill="#1F2328">KotoImmerse &amp; Tracker Japa</text>
-        <text class="hl-mono" x="20" y="49" font-size="13.5" fill="#57606A">FastAPI · Preact · TS · Whisper</text>
+        <text class="hl-sans" x="20" y="27" font-size="16.5" font-weight="600" fill="#1F2328">KotoImmerse · Aloca · Tracker</text>
+        <text class="hl-mono" x="20" y="49" font-size="13.5" fill="#57606A">FastAPI · Next.js · Convex · TS</text>
         <rect x="336" y="18" width="40" height="24" rx="6" fill="#0284C7" fill-opacity="0.10" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1"/>
         <text class="hl-mono" x="347" y="34" font-size="12.5" font-weight="700" fill="#0284C7">L2</text>
       </g>
