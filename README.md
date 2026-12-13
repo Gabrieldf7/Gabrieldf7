@@ -14,7 +14,7 @@ Computer Engineering student at PUC-Campinas who builds working systems end to e
 | [Estação de Alimentação](https://github.com/Gabrieldf7/Estacao_alimentacao) | FPGA pet feeder: BCD real-time clock, two alarms, FSM driving servo and pump outputs, debounced inputs, 7-segment display | VHDL, Intel Quartus, ModelSim |
 | [ULA de 4 bits](https://github.com/Gabrieldf7/ULA) | Structural 4-bit ALU with 8 opcodes, zero/overflow/carry/compare flags, and a testbench for every module | VHDL, Intel Quartus, ModelSim |
 | [Gerenciamento de Falhas](https://github.com/Gabrieldf7/Sistema-de-Gerenciamento-de-Falhas-em-Equipamentos-Computacionais) | CLI incident tracker for computer equipment using a hash table and a binary search tree | C |
-| [Lingo Flow](https://github.com/Gabrieldf7/lingoflow) | Earlier browser extension for hover-dictionary lookups and subtitle-based vocabulary mining | JavaScript |
+| [Tracker Japa](https://tracker-japa.vercel.app) | Full-stack tracker for Japanese immersion hours across anime, series, reading, games and YouTube, with MyAnimeList/AniList import and a Pomodoro timer | Python, FastAPI, JavaScript, Tailwind, Vercel |
 
 ## Tools
 
