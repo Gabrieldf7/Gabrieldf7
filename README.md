@@ -1,79 +1,25 @@
-<div align="center">
+# Gabriel Duarte Frias
 
-  <h1>Gabriel Duarte Frias</h1>
+Computer Engineering student at PUC-Campinas who builds working systems end to end: FPGA hardware in VHDL, systems code in C, and a Python + TypeScript language-learning suite.
 
-  <!-- Subtítulo Animado -->
-  <a href="https://github.com/Gabrieldf7">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Engenharia+de+Computa%C3%A7%C3%A3o+@+PUC-Campinas;Pesquisa+em+Vis%C3%A3o+Computacional+%26+Deep+Learning;Sistemas+Digitais%2C+Estruturas+de+Dados+%26+Dev" alt="Typing subtitle" />
-  </a>
+[LinkedIn](https://www.linkedin.com/in/gabrielduartefrias/) · [Email](mailto:gabrielfrias2007@gmail.com) · Campinas, SP, Brazil
 
-  <br/>
+**Start here:** [KotoImmerse](https://github.com/Gabrieldf7/KottolImmerse), a local-first Japanese immersion suite with a FastAPI backend, a Manifest V3 browser extension, and local Whisper subtitle generation.
 
-  <!-- Badges de Contato e Links -->
-  <p align="center">
-    <a href="https://www.linkedin.com/in/SEU-LINKEDIN/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:SEU-EMAIL@dominio.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/Gabrieldf7">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://github.com/Gabrieldf7">
-      <img src="https://img.shields.io/badge/Campinas,_SP-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Localização" />
-    </a>
-  </p>
+## Selected work
 
-</div>
-
----
-
-### 👨‍💻 Sobre Mim
-
-Sou estudante de **Engenharia de Computação na PUC-Campinas** (conclusão prevista para 2029)
-
-### 🛠️ Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,py,js,html,css,linux,git,github,vscode,idea,latex&perline=6" alt="Tech Stack" />
-  <br/><br/>
-  <p>
-    <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-    <img src="https://img.shields.io/badge/scikit--image-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-image" />
-    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
-    <img src="https://img.shields.io/badge/VHDL_(Intel/Altera_FPGA)-0071C5?style=flat-square&logo=intel&logoColor=white" alt="VHDL" />
-    <img src="https://img.shields.io/badge/x86_Assembly-6E4C13?style=flat-square&logo=assemblyscript&logoColor=white" alt="Assembly" />
-  </p>
-</div>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Gabrieldf7&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabrieldf7&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-  <br/>
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabrieldf7&theme=tokyonight" alt="Profile Details" />
-</div>
-
----
-
-### 🚀 Projetos & Pesquisa em Destaque
-
-| Projeto / Iniciativa | Escopo & Descrição Técnica | Tecnologias |
+| Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **Segmentação de Imagens Médicas (CNPEM)** | Pesquisa de Iniciação Científica focada na segmentação de imagens de ressonância magnética utilizando limiarização (Otsu / Multi-Otsu) e redes neurais convolucionais (U-Net). | `Python` `NumPy` `scikit-image` `OpenCV` |
-| **MapsLink** | Projeto de extensão universitária de mapeamento interativo com layout responsivo, manipulação dinâmica de interface e integração estruturada de dados via JSON. | `HTML5` `CSS3` `JavaScript` `JSON` |
-| **ULA de 4 Bits (Sistemas Digitais)** | Modelagem estrutural e simulação de uma Unidade Lógica e Aritmética completa em hardware, incluindo somadores, multiplicadores, comparadores e *testbenches*. | `VHDL` `FPGA` `Quartus` |
-| **Estruturas de Dados & POO** | Implementações práticas de listas encadeadas, pilhas, filas e árvores binárias de busca, além de modelagem de sistemas orientados a objetos. | `C` `Java` |
-| **Immersion Tracker (Em desenvolvimento)** | Aplicação web personalizada para rastreamento de horas de imersão no estudo de japonês, integrando dados de playlists do YouTube e bancos de dados de mídia. | `JavaScript` `Web APIs` `HTML/CSS` |
+| [KotoImmerse](https://github.com/Gabrieldf7/KottolImmerse) | Subtitle overlay for 10+ streaming sites, GPU Whisper transcription, JMdict dictionary lookups, and one-click Anki sentence mining | Python, FastAPI, TypeScript, Preact, Vite |
+| [Estação de Alimentação](https://github.com/Gabrieldf7/Estacao_alimentacao) | FPGA pet feeder: BCD real-time clock, two alarms, FSM driving servo and pump outputs, debounced inputs, 7-segment display | VHDL, Intel Quartus, ModelSim |
+| [ULA de 4 bits](https://github.com/Gabrieldf7/ULA) | Structural 4-bit ALU with 8 opcodes, zero/overflow/carry/compare flags, and a testbench for every module | VHDL, Intel Quartus, ModelSim |
+| [Gerenciamento de Falhas](https://github.com/Gabrieldf7/Sistema-de-Gerenciamento-de-Falhas-em-Equipamentos-Computacionais) | CLI incident tracker for computer equipment using a hash table and a binary search tree | C |
+| [Lingo Flow](https://github.com/Gabrieldf7/lingoflow) | Earlier browser extension for hover-dictionary lookups and subtitle-based vocabulary mining | JavaScript |
 
----
+## Tools
 
-<div align="center">
-  <p><i>Vamos nos conectar e construir algo interessante juntos!</i></p>
-  <img src="https://komarev.com/ghpvc/?username=Gabrieldf7&label=Visualiza%C3%A7%C3%B5es+do+Perfil&color=0e75b6&style=flat-square" alt="komarev" />
-</div>
+C, Java, Python, TypeScript/JavaScript, VHDL, x86 Assembly · FastAPI, Preact, Vite, Tailwind · Intel Quartus, ModelSim · Git, Linux, LaTeX
+
+## Now
+
+Studying Computer Engineering at PUC-Campinas (graduating 2029) and actively developing KotoImmerse. Open to internship opportunities.
